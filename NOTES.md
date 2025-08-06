@@ -1,0 +1,3 @@
+- Found that Elgato Control Center uses HTTP requests (discovered in app's Defaults.plist)
+- Confirmed HTTP API works on port 9123 with endpoint `/elgato/lights`
+- Scripts include proper Raycast metadata headers for integration
